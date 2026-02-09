@@ -1,6 +1,6 @@
 <?php
 function getTotalPrice($price, $qty) {
-    echo $price * $qty; // ❌ logic + output mixed
+    return $price * $qty;
 }
 
 getTotalPrice(100, 2);
